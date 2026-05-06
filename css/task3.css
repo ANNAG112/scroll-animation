@@ -1,0 +1,40 @@
+*,
+*::after,
+*::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.carousel {
+  display: flex; 
+  overflow-x: scroll; 
+  flex-direction: row;
+  padding: 10px; 
+  gap: 10px; 
+
+}
+
+
+.img {
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;
+  border: solid blueviolet;
+  gap: 70px;
+  object-fit: cover;
+  flex-shrink: 0;
+  animation: grow 2s ease-in-out;
+  animation-timeline: view (inline 50% 50%);
+}
+
+@keyframes grow {
+    from {
+        transform: scaleX(1);
+
+    }
+    to{
+        transform:scaleX(1.5);
+    }
+}
